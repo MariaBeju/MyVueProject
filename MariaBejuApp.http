@@ -1,0 +1,6 @@
+@MariaBejuApp_HostAddress = http://localhost:5135
+
+GET {{MariaBejuApp_HostAddress}}/
+Accept: application/json
+
+###
